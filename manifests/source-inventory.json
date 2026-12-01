@@ -1,0 +1,1052 @@
+[
+  {
+    "component": "active-opencode-config",
+    "source": "${OPENCODE_HOME}/opencode.json",
+    "destination": "config/opencode/opencode.sanitized.json",
+    "sha256": "04512cb7eda696ed26f4b9246e92aa71aa7919f4fec793fcba096234a9cdeeab",
+    "status": "SANITIZED_ACTIVE_COPY"
+  },
+  {
+    "component": "active-agent-instructions",
+    "source": "${OPENCODE_HOME}/AGENTS.md",
+    "destination": "agents/AGENTS.installed.md",
+    "sha256": "1b8af051cb2c4bfa3b2fade4b85a18d1688e8ef9281f7c6914d7768d328c0b13",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/plugins/opencode-completion-guard/index.ts",
+    "destination": "plugins/opencode-completion-guard/index.ts",
+    "sha256": "f6e9baeb346928bd49fc25a6b0ec7ea3a5ebe8707e63f0839f4461107a6404b9",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/plugins/opencode-completion-guard/package.json",
+    "destination": "plugins/opencode-completion-guard/package.json",
+    "sha256": "de1326e605b27b6fccd88174ddc8a44630fb24561c57a51eaef2bfcd121ea1fb",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/plugins/opencode-completion-guard/README.md",
+    "destination": "plugins/opencode-completion-guard/README.md",
+    "sha256": "8aadfd513a1ce20aa8103e2f095ea93d4c654c8d22865c8cd9aee565e49d476f",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/plugins/opencode-completion-guard/core.mjs",
+    "destination": "plugins/opencode-completion-guard/core.mjs",
+    "sha256": "6ceaf45de824d15d681bfafb1d96baf44fcbcff3c1e06011180b170842db5518",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/plugins/opencode-harness-evidence/code_index.py",
+    "destination": "plugins/opencode-harness-evidence/code_index.py",
+    "sha256": "8b655f34caaf7e0d2ad763b4ca9821637c4e9752372c39eea2898380a8137f57",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/plugins/opencode-harness-evidence/index.ts",
+    "destination": "plugins/opencode-harness-evidence/index.ts",
+    "sha256": "ffc42159d0c02bdf00db6e4a8e6920caa68f57953286ee9a7c687c57b03cb22d",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/plugins/opencode-harness-evidence/package.json",
+    "destination": "plugins/opencode-harness-evidence/package.json",
+    "sha256": "d14c8a94202dd24d193000c0375fced02c30333513df2abec4a881d539314940",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/plugins/opencode-harness-evidence/test.mjs",
+    "destination": "plugins/opencode-harness-evidence/test.mjs",
+    "sha256": "b5dfd4252d90d9df26d512192a4a8cb796391b047bd5307d7c02d985789a0d67",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/plugins/opencode-harness-evidence/observability.py",
+    "destination": "plugins/opencode-harness-evidence/observability.py",
+    "sha256": "8e7d6e90bb4e77e49e120f2541ce745efac5a79eb57435519bfbd0b4d481c234",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/plugins/opencode-harness-evidence/core.mjs",
+    "destination": "plugins/opencode-harness-evidence/core.mjs",
+    "sha256": "964456d9bcfb6cdd70b6ecfc94d8df9c363d4c6b002e5ff600cba977a9038c94",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/plugins/opencode-tool-guard/index.ts",
+    "destination": "plugins/opencode-tool-guard/index.ts",
+    "sha256": "ddcd9c182585f821fcc98c03281b45aac4b29a471275c6b8ceb56c2a6be7ab14",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/plugins/opencode-tool-guard/package.json",
+    "destination": "plugins/opencode-tool-guard/package.json",
+    "sha256": "28e6b3f3a6e4b3fa6d8ae6c4b5ec39e1da1918d830e5e276f79e0392b3865f13",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/plugins/opencode-tool-guard/README.md",
+    "destination": "plugins/opencode-tool-guard/README.md",
+    "sha256": "2b2b12d114554cca6afeeb6d8b410b955e2302fcea202e94d81ab6bda91dccec",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/plugins/opencode-tool-guard/core.mjs",
+    "destination": "plugins/opencode-tool-guard/core.mjs",
+    "sha256": "c491c04e8d9208aa30c6bb0f43d1c0d31b4db93ce1d711bffa6b2ea38812da33",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/plugins/opencode-harness-final/code_index.py",
+    "destination": "plugins/opencode-harness-final/code_index.py",
+    "sha256": "8b655f34caaf7e0d2ad763b4ca9821637c4e9752372c39eea2898380a8137f57",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/plugins/opencode-harness-final/index.ts",
+    "destination": "plugins/opencode-harness-final/index.ts",
+    "sha256": "350baef81a3195dba223dbd143ae5f3c1907f9769685bb40a2fd458831118c9d",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/plugins/opencode-harness-final/package.json",
+    "destination": "plugins/opencode-harness-final/package.json",
+    "sha256": "093849999ba4a8db0a9910e9e11775c33474193da33aa0c6d173c314e5c48735",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/plugins/opencode-harness-final/ledger.mjs",
+    "destination": "plugins/opencode-harness-final/ledger.mjs",
+    "sha256": "c152ecd682a2421b43c192bfea1600dca269dce10cc7abd086d6e0dde8e78e34",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/plugins/opencode-harness-final/test.mjs",
+    "destination": "plugins/opencode-harness-final/test.mjs",
+    "sha256": "e15cf6381ac22d6da7ce0965ff743ac9c50466a08443a7c582631dff855a8ce0",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/plugins/opencode-harness-final/observability.py",
+    "destination": "plugins/opencode-harness-final/observability.py",
+    "sha256": "8e7d6e90bb4e77e49e120f2541ce745efac5a79eb57435519bfbd0b4d481c234",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/plugins/opencode-harness-final/core.mjs",
+    "destination": "plugins/opencode-harness-final/core.mjs",
+    "sha256": "514b352614db22e5b753b962f8bb11a6d49bb993873518d30bfbefc97209edf5",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/plugins/opencode-engineering-toolkit/index.ts",
+    "destination": "plugins/opencode-engineering-toolkit/index.ts",
+    "sha256": "1b426460e88241e9e5ea143bb3e8455645c8fb440914139bd23ee7d4acda08f0",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/plugins/opencode-engineering-toolkit/package.json",
+    "destination": "plugins/opencode-engineering-toolkit/package.json",
+    "sha256": "7028c162c722f7063d9fbea6229204cc2ea3ef64c1e464954ecf1088627d76a5",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/plugins/opencode-engineering-toolkit/README.md",
+    "destination": "plugins/opencode-engineering-toolkit/README.md",
+    "sha256": "ae6c15f8a7e59c050eb688efdf2994113b9fa267d6db47761b88e72896ce458e",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/plugins/opencode-engineering-toolkit/core.mjs",
+    "destination": "plugins/opencode-engineering-toolkit/core.mjs",
+    "sha256": "19a7d35d490cb356ef2414c583701e008f47c12003de24602a00bc8ef73bb775",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/plugins/opencode-context-guard/index.ts",
+    "destination": "plugins/opencode-context-guard/index.ts",
+    "sha256": "b342b7dbea113f21975421b4415b1c89d20acc0a364e793362e3a1462893a45d",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/plugins/opencode-context-guard/package.json",
+    "destination": "plugins/opencode-context-guard/package.json",
+    "sha256": "344b358ceef7667ba163501ec58eb4665f19ed44bebab4cae9fd05fd7aef2c07",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/plugins/opencode-context-guard/README.md",
+    "destination": "plugins/opencode-context-guard/README.md",
+    "sha256": "2b2b12d114554cca6afeeb6d8b410b955e2302fcea202e94d81ab6bda91dccec",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/plugins/opencode-context-guard/core.mjs",
+    "destination": "plugins/opencode-context-guard/core.mjs",
+    "sha256": "c112f53d5f968d67f2c571f6e66016a0323bcfdf43f7e1431b7cbaeaef30f2e3",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/plugins/opencode-research-guard/index.ts",
+    "destination": "plugins/opencode-research-guard/index.ts",
+    "sha256": "c74e77dbed1a9bf07869be0eeb2555aa1a63aa49ff85b5acb22b0ac69a5ee1f5",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/plugins/opencode-research-guard/package.json",
+    "destination": "plugins/opencode-research-guard/package.json",
+    "sha256": "f991d17d29890dc5727b06bc943348fcbf8bd746fcd5ade377a71c9bbcbda9b3",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/plugins/opencode-research-guard/README.md",
+    "destination": "plugins/opencode-research-guard/README.md",
+    "sha256": "4de52a86b72d42e0eb8fbbe208cca5fa755e1854f26d21acfe42e213b09538a9",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/plugins/opencode-progress-guard/index.ts",
+    "destination": "plugins/opencode-progress-guard/index.ts",
+    "sha256": "054845970ef167f3cac363b288e5688279c8914cfcfbf2c874609c0695c3e02e",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/plugins/opencode-progress-guard/package.json",
+    "destination": "plugins/opencode-progress-guard/package.json",
+    "sha256": "97022beb640e3e1f1d0466e93980705bc4792f0d63e3bc770733175b597a3b85",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/plugins/opencode-progress-guard/README.md",
+    "destination": "plugins/opencode-progress-guard/README.md",
+    "sha256": "2b2b12d114554cca6afeeb6d8b410b955e2302fcea202e94d81ab6bda91dccec",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/plugins/opencode-progress-guard/core.mjs",
+    "destination": "plugins/opencode-progress-guard/core.mjs",
+    "sha256": "4b176b7ead16e8f3dd75ca435a3cd2bef2b9cb0a785cc585cabab37cbb2ef026",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/plugins/opencode-research-guard/scripts/integrate.mjs",
+    "destination": "plugins/opencode-research-guard/scripts/integrate.mjs",
+    "sha256": "a582358c9c6af957270ff9839393a7c35f59bc07c48550d83e42921f36c63d59",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/plugins/opencode-research-guard/src/team.ts",
+    "destination": "plugins/opencode-research-guard/src/team.ts",
+    "sha256": "7758d5ee10e3d8ea00e0e3fbbe2fe2b1ea396c783f8d3436f44acc6e46e08cbe",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/plugins/opencode-research-guard/src/progress.ts",
+    "destination": "plugins/opencode-research-guard/src/progress.ts",
+    "sha256": "68c9fc0bda23fd89c1dd59836db87edd36dda8e4f944b3f325e8ca06341570a3",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/plugins/opencode-research-guard/src/evidence.ts",
+    "destination": "plugins/opencode-research-guard/src/evidence.ts",
+    "sha256": "e0adf897c531ddf32ede36085e8daec47d692c950b743338dec555b6f8d40c87",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/plugins/opencode-research-guard/src/source.ts",
+    "destination": "plugins/opencode-research-guard/src/source.ts",
+    "sha256": "5a80048b592ac1a1f995b05e92fb6b081213d5377206732b3d8e9e0947bd7c04",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/plugins/opencode-research-guard/src/guard.ts",
+    "destination": "plugins/opencode-research-guard/src/guard.ts",
+    "sha256": "b65550ac358752807fd733dbfa08bafa6f62148505c32972bf83e06b23f30867",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/plugins/opencode-research-guard/src/core.ts",
+    "destination": "plugins/opencode-research-guard/src/core.ts",
+    "sha256": "c669885c693651aef07a4c59f0f96e1330e90b83a3b5de0432ffe623e78d637c",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/plugins/opencode-research-guard/src/state.ts",
+    "destination": "plugins/opencode-research-guard/src/state.ts",
+    "sha256": "1f0a336db244ad7df984fb345c1a5df6ce9fc750b6a96107182ffe5571ed9a26",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/plugins/opencode-research-guard/src/binding.ts",
+    "destination": "plugins/opencode-research-guard/src/binding.ts",
+    "sha256": "d1331e20520ca989bbbc5bdb0d22237a6929a35c7399966d37fd184cd7a4d979",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/plugins/opencode-research-guard/test/team.test.ts",
+    "destination": "plugins/opencode-research-guard/test/team.test.ts",
+    "sha256": "122a8e2d5b66676b188dd3017913ec85aa0093557f25be720279545b96551b70",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/plugins/opencode-research-guard/test/source.test.ts",
+    "destination": "plugins/opencode-research-guard/test/source.test.ts",
+    "sha256": "d6a9a3a60299947ce8105696d9619f8178e167d49b9fcb3e9c85bf0df04f78fe",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/plugins/opencode-research-guard/test/progress.test.ts",
+    "destination": "plugins/opencode-research-guard/test/progress.test.ts",
+    "sha256": "761462690f231aa7590e3dd5e3fb25b1e08e1033272d4533706e4fd6f8ed2c05",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/plugins/opencode-research-guard/test/core.test.ts",
+    "destination": "plugins/opencode-research-guard/test/core.test.ts",
+    "sha256": "a8a2d38de9f7ac45702f419b6679518a88d639e5e9e6ac7a026ecd0c3a64b06a",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/plugins/opencode-research-guard/test/evidence.test.ts",
+    "destination": "plugins/opencode-research-guard/test/evidence.test.ts",
+    "sha256": "95d51a1f915f64c28580ed699d1f45374591a3d527961b1036a8b563326d2467",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/plugins/opencode-research-guard/test/hooks.test.ts",
+    "destination": "plugins/opencode-research-guard/test/hooks.test.ts",
+    "sha256": "960edb06e7bbc70da0603a87abf93ed1c27557af4dd0906fac2e327cd4d86c3f",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/skills/architecture-diagrams/SKILL.md",
+    "destination": "skills/architecture-diagrams/SKILL.md",
+    "sha256": "ca1aa3db5ae9c994c8d6053fac5921097026fc2df9501972cc5f9174ecb5b86e",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/skills/technical-documentation/SKILL.md",
+    "destination": "skills/technical-documentation/SKILL.md",
+    "sha256": "0480ffb833395d1ba991de9d8b8107bdd13ed590a66ffb6752a532bee4132f6d",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/skills/context-recovery/SKILL.md",
+    "destination": "skills/context-recovery/SKILL.md",
+    "sha256": "c31d48f03826610c960e7b323649135911fa97cbd7c5a07f781986ea73dc26c1",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/skills/documentation-validation/SKILL.md",
+    "destination": "skills/documentation-validation/SKILL.md",
+    "sha256": "ba18d0a6033a097f3ef0ad37dbcf4bf955bde63b1682fd9a55f75f7afc9be135",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/skills/task-management/SKILL.md",
+    "destination": "skills/task-management/SKILL.md",
+    "sha256": "00af6a3fc985a80860fff3adf621ef97e38a9ffddc8065e005e19143640f0fd8",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/skills/bilingual-documentation/SKILL.md",
+    "destination": "skills/bilingual-documentation/SKILL.md",
+    "sha256": "3f452f0871b48252564139354a700506d01eb4a8ffc01fcdd3e7df98dfd58c44",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/skills/sequential-orchestration/SKILL.md",
+    "destination": "skills/sequential-orchestration/SKILL.md",
+    "sha256": "bb9169f126eb7629a7b9b9026b391c68e320221e4df2c6be8205e512592b113d",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/skills/research-methodology/SKILL.md",
+    "destination": "skills/research-methodology/SKILL.md",
+    "sha256": "1bd836ac4e7f8dac2471c4428e553aa796b0c47d044f158f6d7e0d6c95580c31",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/skills/adr-documentation/SKILL.md",
+    "destination": "skills/adr-documentation/SKILL.md",
+    "sha256": "ecd935020ff3e3cbaaa0aadbbc613d1b4ffccfdcacdf89a5b175484456ef346d",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/skills/agent-handoff/SKILL.md",
+    "destination": "skills/agent-handoff/SKILL.md",
+    "sha256": "1d848fe573b1aa88cadf8718d271694f254dfdb7ff0746326c9a050c49d2b89b",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/skills/api-documentation/SKILL.md",
+    "destination": "skills/api-documentation/SKILL.md",
+    "sha256": "81dc3f77e8303ebb66724b6ff4c96aa565f837844cecb896ec64fc4ca843a403",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/skills/task-decomposition/SKILL.md",
+    "destination": "skills/task-decomposition/SKILL.md",
+    "sha256": "079de87e00432b071e86e93e4e339bb7aa1ae6e4fdb69b691139f44f3b90410e",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/templates/orchestration.md",
+    "destination": "instructions/templates/orchestration.md",
+    "sha256": "1cc4a8a8c5960265a6affad6acbea3cfe2e51c4b324fbf2916fba0c054568351",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/templates/atomic-handoff.md",
+    "destination": "instructions/templates/atomic-handoff.md",
+    "sha256": "80c0bce5af8d3cf5ab184f1f520bb5902298bc9e85025c0522aca8210ddb8631",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/templates/handoff.md",
+    "destination": "instructions/templates/handoff.md",
+    "sha256": "62960bd2ee789fb236828e61e6cb7dc0c458c3298f46bb4ed5d604dcaef31a9b",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/templates/development.md",
+    "destination": "instructions/templates/development.md",
+    "sha256": "9c022dfb339ec4301c11a13e517eedd17e7c57b82da8a7275acf057325dde3ba",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/templates/index.md",
+    "destination": "instructions/templates/index.md",
+    "sha256": "340c235825f44fb0e34e66ebba892ace31cb5da1afb1597f8e06f5d303848914",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/templates/testing.md",
+    "destination": "instructions/templates/testing.md",
+    "sha256": "8561f727832eab0152f64d0c6dbf7cba1efd011a0ae3f1c75acfc2e956aa5b29",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/templates/research.md",
+    "destination": "instructions/templates/research.md",
+    "sha256": "5cf350a59fcf3d789dadcc1aca604d43d0c331dffda3faaff5dfe210b099a87e",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/templates/review.md",
+    "destination": "instructions/templates/review.md",
+    "sha256": "bbba369570fb13e721fa57e59e0462835f58ff6681b7cede067523fb4e42e041",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/templates/atomic-task.md",
+    "destination": "instructions/templates/atomic-task.md",
+    "sha256": "7a525ec26b5af8f7c0506cf60c1b563081fb4d203a7ab6dcabf47971c2089933",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/templates/planning.md",
+    "destination": "instructions/templates/planning.md",
+    "sha256": "4dd235cb08b0fda2929b718a3750695173651755fa26c0825d0e3cc4784b5293",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "historical-installer-or-hotfix",
+    "source": "${WINDOWS_DOWNLOADS}/opencode_v11.py",
+    "destination": "scripts/historical/opencode_v11.py",
+    "sha256": "8d75da36fae2afa1e4d3f56119270053bb00a9cd9a6621e3fe4c1a27edc473cf",
+    "status": "HISTORICAL"
+  },
+  {
+    "component": "historical-installer-or-hotfix",
+    "source": "${WINDOWS_DOWNLOADS}/opencode_v11_1.py",
+    "destination": "scripts/historical/opencode_v11_1.py",
+    "sha256": "9a61d14949f07b6a78caa747f179d9c086e0f5046ba126848282686f58ab0fd8",
+    "status": "HISTORICAL"
+  },
+  {
+    "component": "historical-installer-or-hotfix",
+    "source": "${WINDOWS_DOWNLOADS}/opencode_v11_10.py",
+    "destination": "scripts/historical/opencode_v11_10.py",
+    "sha256": "57a8acd7d133eb6eefa13901033fbfa3864d48e80dce4f9f517cea8b180ae499",
+    "status": "HISTORICAL"
+  },
+  {
+    "component": "historical-installer-or-hotfix",
+    "source": "${WINDOWS_DOWNLOADS}/opencode_v11_11.py",
+    "destination": "scripts/historical/opencode_v11_11.py",
+    "sha256": "47df966070e2d71eed70fd0e0d82699191a643958f04dfb066a195ad714965a9",
+    "status": "HISTORICAL"
+  },
+  {
+    "component": "historical-installer-or-hotfix",
+    "source": "${WINDOWS_DOWNLOADS}/opencode_v11_11_1.py",
+    "destination": "scripts/historical/opencode_v11_11_1.py",
+    "sha256": "0df77d856388e9dd287d3c4aa36a4e0449c6b19e61e833385b61ed05fac5f9bd",
+    "status": "HISTORICAL"
+  },
+  {
+    "component": "historical-installer-or-hotfix",
+    "source": "${WINDOWS_DOWNLOADS}/opencode_v11_12.py",
+    "destination": "scripts/historical/opencode_v11_12.py",
+    "sha256": "7d49196a5f52415de9946806841df774e8383b0c5e04408db7986c77c2d2e05e",
+    "status": "HISTORICAL"
+  },
+  {
+    "component": "historical-installer-or-hotfix",
+    "source": "${WINDOWS_DOWNLOADS}/opencode_v11_13.py",
+    "destination": "scripts/historical/opencode_v11_13.py",
+    "sha256": "5b020c6fc4829530d85c93ee72409c17e7b920f68aa8bf19df16774cdf2be70a",
+    "status": "HISTORICAL"
+  },
+  {
+    "component": "historical-installer-or-hotfix",
+    "source": "${WINDOWS_DOWNLOADS}/opencode_v11_3.py",
+    "destination": "scripts/historical/opencode_v11_3.py",
+    "sha256": "46a35a331cff8a5d73b22f2b7b4155c62275ee5ac710dd98fcbebc84edff6104",
+    "status": "HISTORICAL"
+  },
+  {
+    "component": "historical-installer-or-hotfix",
+    "source": "${WINDOWS_DOWNLOADS}/opencode_v11_4.py",
+    "destination": "scripts/historical/opencode_v11_4.py",
+    "sha256": "49e7f6bd350610b83c1f7a1cff84a38bd06ca8f30108a6d8c1dd871a950f66af",
+    "status": "HISTORICAL"
+  },
+  {
+    "component": "historical-installer-or-hotfix",
+    "source": "${WINDOWS_DOWNLOADS}/opencode_v11_5.py",
+    "destination": "scripts/historical/opencode_v11_5.py",
+    "sha256": "09db6c41698c7003d525742375dc7cb37c63a21c9a2a523839eba09e60379a28",
+    "status": "HISTORICAL"
+  },
+  {
+    "component": "historical-installer-or-hotfix",
+    "source": "${WINDOWS_DOWNLOADS}/opencode_v11_6.py",
+    "destination": "scripts/historical/opencode_v11_6.py",
+    "sha256": "ee7af9ecc4132b831da0620be704166ce8507b9b4597058784b233b80d1fc2e7",
+    "status": "HISTORICAL"
+  },
+  {
+    "component": "historical-installer-or-hotfix",
+    "source": "${WINDOWS_DOWNLOADS}/opencode_v11_7.py",
+    "destination": "scripts/historical/opencode_v11_7.py",
+    "sha256": "799f416aea707e146c2c410b68cf9cd27e8886820324e276b81e55ef5eba6050",
+    "status": "HISTORICAL"
+  },
+  {
+    "component": "historical-installer-or-hotfix",
+    "source": "${WINDOWS_DOWNLOADS}/opencode_v11_8.py",
+    "destination": "scripts/historical/opencode_v11_8.py",
+    "sha256": "7f301e6e3d933df3eb4ec642ccf7bffc265ddc0892e6c574a9106580ebcbd38d",
+    "status": "HISTORICAL"
+  },
+  {
+    "component": "historical-installer-or-hotfix",
+    "source": "${WINDOWS_DOWNLOADS}/opencode_v11_9.py",
+    "destination": "scripts/historical/opencode_v11_9.py",
+    "sha256": "c491f16f261b40f223dd9895826804471741e5e106e25e74bdebefee3ffeb46a",
+    "status": "HISTORICAL"
+  },
+  {
+    "component": "historical-installer-or-hotfix",
+    "source": "${WINDOWS_DOWNLOADS}/opencode_team_fix.py",
+    "destination": "scripts/historical/opencode_team_fix.py",
+    "sha256": "d73686f5c88488eb9b44a565c029fd113b9bdc2aab337e98d3234bc02a09be94",
+    "status": "HISTORICAL"
+  },
+  {
+    "component": "historical-installer-or-hotfix",
+    "source": "${WINDOWS_DOWNLOADS}/opencode_team_terminal_fix.py",
+    "destination": "scripts/historical/opencode_team_terminal_fix.py",
+    "sha256": "e24f3072a9182fbebe3b91591088398821f007eaaf1a7d98cf95b5020624db4c",
+    "status": "HISTORICAL"
+  },
+  {
+    "component": "historical-installer-or-hotfix",
+    "source": "${WINDOWS_DOWNLOADS}/opencode_h1_h2.py",
+    "destination": "scripts/historical/opencode_h1_h2.py",
+    "sha256": "8e7d6e90bb4e77e49e120f2541ce745efac5a79eb57435519bfbd0b4d481c234",
+    "status": "HISTORICAL"
+  },
+  {
+    "component": "historical-installer-or-hotfix",
+    "source": "${WINDOWS_DOWNLOADS}/opencode_h3_h5.py",
+    "destination": "scripts/historical/opencode_h3_h5.py",
+    "sha256": "de6b8241c6ceb68f4eb271adcb78bda651bbbad573d09f6a6ed99a4d8574b26f",
+    "status": "HISTORICAL"
+  },
+  {
+    "component": "historical-installer-or-hotfix",
+    "source": "${WINDOWS_DOWNLOADS}/opencode_harness_final.py",
+    "destination": "scripts/historical/opencode_harness_final.py",
+    "sha256": "fb870369e35c593e7915e2f159ef8c429ccb1f8ae9cf49a8c19d9978fe794ba9",
+    "status": "HISTORICAL"
+  },
+  {
+    "component": "historical-installer-or-hotfix",
+    "source": "${WINDOWS_DOWNLOADS}/opencode_harness_next.py",
+    "destination": "scripts/historical/opencode_harness_next.py",
+    "sha256": "e0fc6918c4206da0bf5954962484cd55532fdb1d53a2b16a00f73011cf0ebd68",
+    "status": "HISTORICAL"
+  },
+  {
+    "component": "historical-installer-or-hotfix",
+    "source": "${WINDOWS_DOWNLOADS}/atualizar_agent_guard_v10 (1).py",
+    "destination": "scripts/historical/atualizar_agent_guard_v10 (1).py",
+    "sha256": "1b61f41baa7b608b1fd8a760fbcb52bc2d3d01fad2df983a3361a2387ae32af9",
+    "status": "HISTORICAL"
+  },
+  {
+    "component": "historical-installer-or-hotfix",
+    "source": "${WINDOWS_DOWNLOADS}/atualizar_agent_guard_v10.py",
+    "destination": "scripts/historical/atualizar_agent_guard_v10.py",
+    "sha256": "1b61f41baa7b608b1fd8a760fbcb52bc2d3d01fad2df983a3361a2387ae32af9",
+    "status": "HISTORICAL"
+  },
+  {
+    "component": "historical-installer-or-hotfix",
+    "source": "${WINDOWS_DOWNLOADS}/atualizar_progress_guard.py",
+    "destination": "scripts/historical/atualizar_progress_guard.py",
+    "sha256": "8665ed90f84c52d5cb71f35431d02b91e471caf8f447c5d59ad7e6fed5f92f75",
+    "status": "HISTORICAL"
+  },
+  {
+    "component": "historical-installer-or-hotfix",
+    "source": "${WINDOWS_DOWNLOADS}/atualizar_research_guard.py",
+    "destination": "scripts/historical/atualizar_research_guard.py",
+    "sha256": "558affadf8ada8b9a1f01b02410277883f5efea9072f034f5cc33b1d99777f0a",
+    "status": "HISTORICAL"
+  },
+  {
+    "component": "historical-installer-or-hotfix",
+    "source": "${WINDOWS_DOWNLOADS}/corrigir_research_guard.py",
+    "destination": "scripts/historical/corrigir_research_guard.py",
+    "sha256": "fb2fbb14fb82923adbf730d1d21701ce63add66fb3c82fd6dfe1415dfed33b27",
+    "status": "HISTORICAL"
+  },
+  {
+    "component": "historical-installer-or-hotfix",
+    "source": "${WINDOWS_DOWNLOADS}/refatorar_opencode.py",
+    "destination": "scripts/historical/refatorar_opencode.py",
+    "sha256": "1f3cb4b41deb2d8a8f290e54690cd7b3e68a3413ba1c55de8e384586cc384f6e",
+    "status": "HISTORICAL"
+  },
+  {
+    "component": "bonsai-model-preset",
+    "source": "${BONSAI_HOME}/models.ini",
+    "destination": "config/bonsai/models.sanitized.ini",
+    "sha256": "df473a7d7e5d8750c9cc682003b2d2fbc86da974ee3da753fd2b3a2194e8faa0",
+    "status": "SANITIZED_ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/opencode-research-guard/index.ts",
+    "destination": "plugins/research-guard-source/index.ts",
+    "sha256": "802087919aacdb5a66cdbb63904304df258742ab096da8518a0b978eb5f00291",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/opencode-research-guard/package.json",
+    "destination": "plugins/research-guard-source/package.json",
+    "sha256": "f991d17d29890dc5727b06bc943348fcbf8bd746fcd5ade377a71c9bbcbda9b3",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/opencode-research-guard/README.md",
+    "destination": "plugins/research-guard-source/README.md",
+    "sha256": "e6ee7824439b33c6a84681fc9e94671b0b7496dd1fd280a59df9496b59599ffe",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/opencode-research-guard/scripts/integrate.mjs",
+    "destination": "plugins/research-guard-source/scripts/integrate.mjs",
+    "sha256": "a582358c9c6af957270ff9839393a7c35f59bc07c48550d83e42921f36c63d59",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/opencode-research-guard/src/core.ts",
+    "destination": "plugins/research-guard-source/src/core.ts",
+    "sha256": "3ea58c39a64d71b5f6426ee468dca3cfdeae23049a0e141117bb7d2fa6c83864",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/opencode-research-guard/src/state.ts",
+    "destination": "plugins/research-guard-source/src/state.ts",
+    "sha256": "c4f00a3c8fac99e07005dfdfc274964606f2fbb12c16b39729b2f639b1fbd1e2",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/opencode-research-guard/test/core.test.ts",
+    "destination": "plugins/research-guard-source/test/core.test.ts",
+    "sha256": "07215c842351274682862f1119a0168e8bfb063838b11d6bc04b2e16400ebadd",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/opencode-research-guard/integration-fixture/.opencode/work/TASK-INTEGRATION/index.md",
+    "destination": "plugins/research-guard-source/integration-fixture/.opencode/work/TASK-INTEGRATION/index.md",
+    "sha256": "9cc2e4cbd77cf1f43d398952be432fe4883fbae4e8ed6854dddb32c8f258e3ee",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/opencode-research-guard/integration-fixture/.opencode/work/TASK-INTEGRATION/handoffs/RES-01.md",
+    "destination": "plugins/research-guard-source/integration-fixture/.opencode/work/TASK-INTEGRATION/handoffs/RES-01.md",
+    "sha256": "c2c3945b0f2d7b10aa2e91cb8327e5114350bdf087d359160c37c43f98c2b018",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/opencode-research-guard/integration-fixture/.opencode/work/TASK-INTEGRATION/research/.gitkeep",
+    "destination": "plugins/research-guard-source/integration-fixture/.opencode/work/TASK-INTEGRATION/research/.gitkeep",
+    "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "installed-open-code",
+    "source": "${OPENCODE_HOME}/opencode-research-guard/integration-fixture/.opencode/work/TASK-INTEGRATION/tasks/RES-01.md",
+    "destination": "plugins/research-guard-source/integration-fixture/.opencode/work/TASK-INTEGRATION/tasks/RES-01.md",
+    "sha256": "3a15d651489b535391aeecd3e283cf26533e3d16b46244e1e2c8d81e0983a2f4",
+    "status": "ACTIVE_COPY"
+  },
+  {
+    "component": "local-model-benchmark",
+    "source": "${LOCAL_BENCHMARK}/README.md",
+    "destination": "benchmarks/README.md",
+    "sha256": "ff46a963ff37f4509a7bef1e961e5df59628e1f1a9739b4c50692b1aa601df4e",
+    "status": "SANITIZED_COPY"
+  },
+  {
+    "component": "local-model-benchmark",
+    "source": "${LOCAL_BENCHMARK}/pyproject.toml",
+    "destination": "benchmarks/pyproject.toml",
+    "sha256": "75e43ebc77f526af780c81f31c48dd759ce4d98ff4e1f7de408b210183f27b3e",
+    "status": "SANITIZED_COPY"
+  },
+  {
+    "component": "local-model-benchmark",
+    "source": "${LOCAL_BENCHMARK}/benchmark/campaign.py",
+    "destination": "benchmarks/benchmark/campaign.py",
+    "sha256": "eda9c0146262daa24080aada789dcdc0f55259174a264029b76bb730d19d6bfc",
+    "status": "SANITIZED_COPY"
+  },
+  {
+    "component": "local-model-benchmark",
+    "source": "${LOCAL_BENCHMARK}/benchmark/catalog.py",
+    "destination": "benchmarks/benchmark/catalog.py",
+    "sha256": "d9548a2cec97dd4fcd3f4cf0f0b2efd98d671ecec529023fd403bfc6ec709956",
+    "status": "SANITIZED_COPY"
+  },
+  {
+    "component": "local-model-benchmark",
+    "source": "${LOCAL_BENCHMARK}/benchmark/consolidate.py",
+    "destination": "benchmarks/benchmark/consolidate.py",
+    "sha256": "68887cef7166f6b97954322776216a7afbbff3858587a34b424dccc45b3f4344",
+    "status": "SANITIZED_COPY"
+  },
+  {
+    "component": "local-model-benchmark",
+    "source": "${LOCAL_BENCHMARK}/benchmark/expansion.py",
+    "destination": "benchmarks/benchmark/expansion.py",
+    "sha256": "344c4a4cdb1945edc80bdf92805263441d98f3adc32c53be62dcabbb833051e9",
+    "status": "SANITIZED_COPY"
+  },
+  {
+    "component": "local-model-benchmark",
+    "source": "${LOCAL_BENCHMARK}/benchmark/expansion_campaign.py",
+    "destination": "benchmarks/benchmark/expansion_campaign.py",
+    "sha256": "85bde3804fa4e136e8f91afa2893bc1e47e1df6a6a887a7cbb71b85828ec04d0",
+    "status": "SANITIZED_COPY"
+  },
+  {
+    "component": "local-model-benchmark",
+    "source": "${LOCAL_BENCHMARK}/benchmark/expansion_kv.py",
+    "destination": "benchmarks/benchmark/expansion_kv.py",
+    "sha256": "e26cb126202379c0508b4c465113258397acb622ee028f8df050e3045adbc649",
+    "status": "SANITIZED_COPY"
+  },
+  {
+    "component": "local-model-benchmark",
+    "source": "${LOCAL_BENCHMARK}/benchmark/expansion_long_context.py",
+    "destination": "benchmarks/benchmark/expansion_long_context.py",
+    "sha256": "31be92a799b05e8addabe7d9989380c73967755cf97c8a8071f76eaae985a647",
+    "status": "SANITIZED_COPY"
+  },
+  {
+    "component": "local-model-benchmark",
+    "source": "${LOCAL_BENCHMARK}/benchmark/expansion_quantization.py",
+    "destination": "benchmarks/benchmark/expansion_quantization.py",
+    "sha256": "fbc2c85d7030db30d09a6bcdff70c499962c858b4724db43180b824dbe611b2b",
+    "status": "SANITIZED_COPY"
+  },
+  {
+    "component": "local-model-benchmark",
+    "source": "${LOCAL_BENCHMARK}/benchmark/expansion_report.py",
+    "destination": "benchmarks/benchmark/expansion_report.py",
+    "sha256": "eda9aed6b52a5b42620e128c075ee0e9bf8043b06714350013986cc6718ea48e",
+    "status": "SANITIZED_COPY"
+  },
+  {
+    "component": "local-model-benchmark",
+    "source": "${LOCAL_BENCHMARK}/benchmark/kv_runtime_campaign.py",
+    "destination": "benchmarks/benchmark/kv_runtime_campaign.py",
+    "sha256": "8fe7bdc7a3702ae0c24202caaa1396f1fc79447c5a94be114309e60af552be1c",
+    "status": "SANITIZED_COPY"
+  },
+  {
+    "component": "local-model-benchmark",
+    "source": "${LOCAL_BENCHMARK}/benchmark/main.py",
+    "destination": "benchmarks/benchmark/main.py",
+    "sha256": "93091a13a9c2c24d5f6173bcd1678c6d3e081bf0ac1a8e4539460e208589b57a",
+    "status": "SANITIZED_COPY"
+  },
+  {
+    "component": "local-model-benchmark",
+    "source": "${LOCAL_BENCHMARK}/benchmark/sandbox.py",
+    "destination": "benchmarks/benchmark/sandbox.py",
+    "sha256": "e7d4955c518d90a6db34d4117fcb3d948cc025297776ef63c960ce691dec5990",
+    "status": "SANITIZED_COPY"
+  },
+  {
+    "component": "local-model-benchmark",
+    "source": "${LOCAL_BENCHMARK}/benchmark/v11.py",
+    "destination": "benchmarks/benchmark/v11.py",
+    "sha256": "daf126e627a66bb24aac123ece6bf36303a69c7f55ca890543acb7379bc0b60b",
+    "status": "SANITIZED_COPY"
+  },
+  {
+    "component": "local-model-benchmark",
+    "source": "${LOCAL_BENCHMARK}/benchmark/v11_confirmation.py",
+    "destination": "benchmarks/benchmark/v11_confirmation.py",
+    "sha256": "1b000047cc558291bf7a5c05b6214df97abd6efc36ca8a5c87774b60f54e15e6",
+    "status": "SANITIZED_COPY"
+  },
+  {
+    "component": "local-model-benchmark",
+    "source": "${LOCAL_BENCHMARK}/benchmark/v11_context.py",
+    "destination": "benchmarks/benchmark/v11_context.py",
+    "sha256": "56d142b57ab1e00fa67cd0c33c9c3e86625be7dc6ade884ba2c853145386e8e5",
+    "status": "SANITIZED_COPY"
+  },
+  {
+    "component": "local-model-benchmark",
+    "source": "${LOCAL_BENCHMARK}/benchmark/v11_escalation.py",
+    "destination": "benchmarks/benchmark/v11_escalation.py",
+    "sha256": "374b38d9ee582db773f48f696d8a9e4d9ec3421e87ca1bcbd69086d0fed6be24",
+    "status": "SANITIZED_COPY"
+  },
+  {
+    "component": "local-model-benchmark",
+    "source": "${LOCAL_BENCHMARK}/benchmark/v11_pressure.py",
+    "destination": "benchmarks/benchmark/v11_pressure.py",
+    "sha256": "537a84114b244b36eb0761e4202c08519d0b13ab10fe8f5fe4098f2fe5fffb86",
+    "status": "SANITIZED_COPY"
+  },
+  {
+    "component": "local-model-benchmark",
+    "source": "${LOCAL_BENCHMARK}/benchmark/v11_professional.py",
+    "destination": "benchmarks/benchmark/v11_professional.py",
+    "sha256": "1beace4010d2745c100bdd14ed24f056c1c4581092722b9a8c86d01ae885b4f0",
+    "status": "SANITIZED_COPY"
+  },
+  {
+    "component": "local-model-benchmark",
+    "source": "${LOCAL_BENCHMARK}/benchmark/v11_report.py",
+    "destination": "benchmarks/benchmark/v11_report.py",
+    "sha256": "6356fb285098995c0b3dd4f3fca8a1f0e82d96026498197d8082ed69ef717bc8",
+    "status": "SANITIZED_COPY"
+  },
+  {
+    "component": "local-model-benchmark",
+    "source": "${LOCAL_BENCHMARK}/benchmark/v11_revalidate.py",
+    "destination": "benchmarks/benchmark/v11_revalidate.py",
+    "sha256": "b001035431089598edf97c7072f6b7a75c97b373123379d816d39b76fe175358",
+    "status": "SANITIZED_COPY"
+  },
+  {
+    "component": "local-model-benchmark",
+    "source": "${LOCAL_BENCHMARK}/benchmark/v11_sampling.py",
+    "destination": "benchmarks/benchmark/v11_sampling.py",
+    "sha256": "5ea8c00f4cfbbb237cc55c8773f0b00c2ffc27ebc56a851ee38fe732cea67eec",
+    "status": "SANITIZED_COPY"
+  },
+  {
+    "component": "local-model-benchmark",
+    "source": "${LOCAL_BENCHMARK}/benchmark/v11_self_correction.py",
+    "destination": "benchmarks/benchmark/v11_self_correction.py",
+    "sha256": "f494d9c260c461cf2faa3ef85b0d106a6169cff07a3e0aa2f9def1a4bdd95f29",
+    "status": "SANITIZED_COPY"
+  },
+  {
+    "component": "local-model-benchmark",
+    "source": "${LOCAL_BENCHMARK}/benchmark/v11_tools.py",
+    "destination": "benchmarks/benchmark/v11_tools.py",
+    "sha256": "11f005cf40496752e8ee119f3d21e563b0f3ad828d74271a1d13f9f2466732bb",
+    "status": "SANITIZED_COPY"
+  },
+  {
+    "component": "local-model-benchmark",
+    "source": "${LOCAL_BENCHMARK}/benchmark/v11_truncation.py",
+    "destination": "benchmarks/benchmark/v11_truncation.py",
+    "sha256": "a51639d236f90fd9029a07d04e96a2f7b4d967eee86fe75d752e95aa53e8c40d",
+    "status": "SANITIZED_COPY"
+  },
+  {
+    "component": "local-model-benchmark",
+    "source": "${LOCAL_BENCHMARK}/benchmark/__init__.py",
+    "destination": "benchmarks/benchmark/__init__.py",
+    "sha256": "81c66edccf2581ffeb8d14c688798d80185839c09a3ad1053d4bb561b041d7e7",
+    "status": "SANITIZED_COPY"
+  },
+  {
+    "component": "local-model-benchmark",
+    "source": "${LOCAL_BENCHMARK}/tests/test_catalog.py",
+    "destination": "benchmarks/tests/test_catalog.py",
+    "sha256": "614dc6b8884bd983fce646d6c1fede428d7c3dcc6667520d2b98cf0b6d6b3ad8",
+    "status": "SANITIZED_COPY"
+  },
+  {
+    "component": "local-model-benchmark",
+    "source": "${LOCAL_BENCHMARK}/tests/test_v11_audit.py",
+    "destination": "benchmarks/tests/test_v11_audit.py",
+    "sha256": "0ee12fca235e1472d9f2fab12619782b88e3cb75acb07e00c2b57859188613cb",
+    "status": "SANITIZED_COPY"
+  },
+  {
+    "component": "local-model-benchmark-report",
+    "source": "${LOCAL_BENCHMARK}/results/v1.1-20261127/REPORT.md",
+    "destination": "benchmarks/reports/v1.1/REPORT.md",
+    "sha256": "602e0bf70e7f95e1404477127de3748a27d0ef4e56ad17eeaf7b8f754b3b9bc2",
+    "status": "SANITIZED_COPY"
+  },
+  {
+    "component": "local-model-benchmark-report",
+    "source": "${LOCAL_BENCHMARK}/results/v1.1-20261127/REPORT.pt-BR.md",
+    "destination": "benchmarks/reports/v1.1/REPORT.pt-BR.md",
+    "sha256": "602e0bf70e7f95e1404477127de3748a27d0ef4e56ad17eeaf7b8f754b3b9bc2",
+    "status": "SANITIZED_COPY"
+  },
+  {
+    "component": "local-model-benchmark-report",
+    "source": "${LOCAL_BENCHMARK}/results/v1.1-20261127/SUMMARY.json",
+    "destination": "benchmarks/reports/v1.1/SUMMARY.json",
+    "sha256": "492b92b54f1566e797f6bae508d33f531cbbf6a5eb48e0e4625c08ea490c0538",
+    "status": "SANITIZED_COPY"
+  },
+  {
+    "component": "local-model-benchmark-report",
+    "source": "${LOCAL_BENCHMARK}/results/v1.1-20261127/KV_CACHE_BENCHMARK.md",
+    "destination": "benchmarks/reports/v1.1/KV_CACHE_BENCHMARK.md",
+    "sha256": "ea766619f5d7651b481c64892c18d14b839e7c930a5f9f6bed30fe39bad6fd4a",
+    "status": "SANITIZED_COPY"
+  },
+  {
+    "component": "local-model-benchmark-report",
+    "source": "${LOCAL_BENCHMARK}/results/v1.1-20261127/MTP_BENCHMARK.md",
+    "destination": "benchmarks/reports/v1.1/MTP_BENCHMARK.md",
+    "sha256": "894deea71672f7226b0e95fd4f85f871e57b3183f4e60ef744017220becc2fc9",
+    "status": "SANITIZED_COPY"
+  },
+  {
+    "component": "local-model-benchmark-report",
+    "source": "${LOCAL_BENCHMARK}/results/v1.1-20261127/PENDING_EXPERIMENTS.md",
+    "destination": "benchmarks/reports/v1.1/PENDING_EXPERIMENTS.md",
+    "sha256": "353fe8a653f693cf4e5311ff3b2cbaba84785d8c2955238d78a62a612e35ffe4",
+    "status": "SANITIZED_COPY"
+  },
+  {
+    "component": "local-model-benchmark-report",
+    "source": "${LOCAL_BENCHMARK}/results/v1.1-20261127/QUANTIZATION_FEASIBILITY.md",
+    "destination": "benchmarks/reports/v1.1/QUANTIZATION_FEASIBILITY.md",
+    "sha256": "db1fc011d0180d33720b58b83adbc5afc07e37a171ba0d9b6d23b050cc5c004c",
+    "status": "SANITIZED_COPY"
+  },
+  {
+    "component": "local-model-benchmark-report",
+    "source": "${LOCAL_BENCHMARK}/results/v1.1-20261127/KV_RUNTIME_CHECKPOINT.json",
+    "destination": "benchmarks/reports/v1.1/KV_RUNTIME_CHECKPOINT.json",
+    "sha256": "b6eb38dd523de1524798554050c59409d3e67c51200584af384d3f3e40b3df47",
+    "status": "SANITIZED_COPY"
+  }
+]

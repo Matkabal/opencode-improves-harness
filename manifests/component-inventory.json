@@ -1,0 +1,58 @@
+[
+  {
+    "component": "OpenCode configuration and 13 agents",
+    "version": "installed baseline (unversioned)",
+    "status": "ACTIVE_SANITIZED_COPY",
+    "source": "${OPENCODE_HOME}",
+    "destination": "config/opencode/, agents/",
+    "dependency": "OpenCode runtime"
+  },
+  {
+    "component": "Installed guards/toolkit/harness plugins",
+    "version": "package manifests preserved",
+    "status": "ACTIVE_COPY",
+    "source": "${OPENCODE_HOME}/plugins",
+    "destination": "plugins/",
+    "dependency": "OpenCode plugin runtime"
+  },
+  {
+    "component": "Research Guard",
+    "version": "installed + local source",
+    "status": "ACTIVE_COPY",
+    "source": "${OPENCODE_HOME}/plugins and ${WINDOWS_USER_HOME}/opencode-research-guard",
+    "destination": "plugins/opencode-research-guard/, plugins/research-guard-source/",
+    "dependency": "Node/Bun"
+  },
+  {
+    "component": "Team recovery and terminal hotfixes",
+    "version": "historical scripts",
+    "status": "HISTORICAL_NOT_ASSERTED_ACTIVE",
+    "source": "${WINDOWS_DOWNLOADS}",
+    "destination": "scripts/historical/",
+    "dependency": "Python/OpenCode config format"
+  },
+  {
+    "component": "H1-H17 harness evolution",
+    "version": "historical scripts recovered",
+    "status": "HISTORICAL_PARTIAL",
+    "source": "${WINDOWS_DOWNLOADS}",
+    "destination": "scripts/historical/",
+    "dependency": "varies by script"
+  },
+  {
+    "component": "Bonsai preset",
+    "version": "installed preset sanitized",
+    "status": "ACTIVE_SANITIZED_COPY",
+    "source": "${BONSAI_HOME}/models.ini",
+    "destination": "config/bonsai/models.sanitized.ini",
+    "dependency": "llama.cpp router and local GGUF files"
+  },
+  {
+    "component": "Local Model Benchmark",
+    "version": "V1/V1.1 collected",
+    "status": "SANITIZED_CODE_AND_AGGREGATED_REPORTS",
+    "source": "${LOCAL_BENCHMARK}",
+    "destination": "benchmarks/",
+    "dependency": "Python; Docker only for code-execution tests"
+  }
+]

@@ -1,0 +1,2135 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "openai/gpt-6-luna",
+  "default_agent": "planner",
+  "providers": {
+    "ollama": {
+      "settings": {
+        "baseURL": "http://127.0.0.1:11434/v1",
+        "headerTimeout": 600000,
+        "chunkTimeout": 900000
+      },
+      "models": {
+        "qwen3-coder-opencode:30b": {
+          "name": "Qwen3 Coder 30B - 32K FAST",
+          "limit": {
+            "context": 32768,
+            "output": 8192
+          }
+        },
+        "qwen3-coder-opencode:64k": {
+          "name": "Qwen3 Coder 30B - 64K EXTENDED",
+          "limit": {
+            "context": 65536,
+            "output": 12288
+          }
+        }
+      }
+    },
+    "bonsai": {
+      "name": "PrismML Bonsai Local",
+      "package": "@opencode/ai/providers/openai-compatible",
+      "settings": {
+        "baseURL": "http://127.0.0.1:18080/v1",
+        "headerTimeout": 600000,
+        "chunkTimeout": 900000
+      },
+      "models": {
+        "bonsai-27b": {
+          "name": "Ternary Bonsai 2.5 27B - 32K MTP",
+          "limit": {
+            "context": 32768,
+            "output": 8192
+          }
+        },
+        "bonsai-27b-64k": {
+          "name": "Ternary Bonsai 2.5 27B - 64K MTP",
+          "limit": {
+            "context": 65536,
+            "output": 12288
+          }
+        },
+        "bonsai-27b-128k": {
+          "name": "Ternary Bonsai 2.5 27B - 128K MTP",
+          "limit": {
+            "context": 131072,
+            "output": 16384
+          }
+        },
+        "qwen35-9b-32k": {
+          "name": "Qwen3.5 9B - 32K - Thinking",
+          "limit": {
+            "context": 32768,
+            "output": 8192
+          }
+        },
+        "qwen35-9b-32k-fast": {
+          "name": "Qwen3.5 9B - 32K - Fast",
+          "limit": {
+            "context": 32768,
+            "output": 8192
+          }
+        },
+        "qwen35-9b-64k": {
+          "name": "Qwen3.5 9B - 64K - Thinking",
+          "limit": {
+            "context": 65536,
+            "output": 12288
+          }
+        },
+        "qwen35-9b-64k-fast": {
+          "name": "Qwen3.5 9B - 64K - Fast",
+          "limit": {
+            "context": 65536,
+            "output": 12288
+          }
+        },
+        "qwen35-9b-128k": {
+          "name": "Qwen3.5 9B - 128K - Thinking",
+          "limit": {
+            "context": 131072,
+            "output": 16384
+          }
+        },
+        "qwen35-9b-128k-fast": {
+          "name": "Qwen3.5 9B - 128K - Fast",
+          "limit": {
+            "context": 131072,
+            "output": 16384
+          }
+        },
+        "qwen3-coder-30b-32k": {
+          "name": "Qwen3 Coder 30B - 32K",
+          "limit": {
+            "context": 32768,
+            "output": 8192
+          }
+        },
+        "qwen3-coder-30b-64k": {
+          "name": "Qwen3 Coder 30B - 64K",
+          "limit": {
+            "context": 65536,
+            "output": 12288
+          }
+        },
+        "mimo-9b-32k": {
+          "name": "MiMo V2.6 Distill 9B - 32K - Thinking",
+          "limit": {
+            "context": 32768,
+            "output": 8192
+          }
+        },
+        "mimo-9b-32k-fast": {
+          "name": "MiMo V2.6 Distill 9B - 32K - Fast",
+          "limit": {
+            "context": 32768,
+            "output": 8192
+          }
+        },
+        "mimo-9b-64k": {
+          "name": "MiMo V2.6 Distill 9B - 64K - Thinking",
+          "limit": {
+            "context": 65536,
+            "output": 12288
+          }
+        },
+        "mimo-9b-64k-fast": {
+          "name": "MiMo V2.6 Distill 9B - 64K - Fast",
+          "limit": {
+            "context": 65536,
+            "output": 12288
+          }
+        },
+        "mimo-9b-128k": {
+          "name": "MiMo V2.6 Distill 9B - 128K - Thinking",
+          "limit": {
+            "context": 131072,
+            "output": 16384
+          }
+        },
+        "mimo-9b-128k-fast": {
+          "name": "MiMo V2.6 Distill 9B - 128K - Fast",
+          "limit": {
+            "context": 131072,
+            "output": 16384
+          }
+        },
+        "qwen38-27b-32k-fast": {
+          "name": "Qwen3.8 27B 32K Fast",
+          "limit": {
+            "context": 32768,
+            "output": 8192
+          }
+        },
+        "qwen38-27b-32k": {
+          "name": "Qwen3.8 27B 32K Thinking",
+          "limit": {
+            "context": 32768,
+            "output": 8192
+          }
+        },
+        "qwen38-27b-64k-fast": {
+          "name": "Qwen3.8 27B 64K Fast",
+          "limit": {
+            "context": 65536,
+            "output": 8192
+          }
+        },
+        "qwen38-27b-64k": {
+          "name": "Qwen3.8 27B 64K Thinking",
+          "limit": {
+            "context": 65536,
+            "output": 8192
+          }
+        }
+      }
+    }
+  },
+  "agents": {
+    "planner": {
+      "description": "Strategic planner and strictly sequential engineering team coordinator",
+      "mode": "primary",
+      "model": "openai/gpt-6-luna",
+      "color": "#3B82F6",
+      "steps": 30,
+      "permissions": [
+        {
+          "action": "*",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "read",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "edit",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "shell",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "glob",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "grep",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "skill",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "todo",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "todowrite",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "todoread",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "external_directory",
+          "resource": "*",
+          "effect": "ask"
+        },
+        {
+          "action": "shell",
+          "resource": "sudo *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "rm -rf *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "git reset --hard *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "git push --force *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "docker volume rm *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "docker compose down -v*",
+          "effect": "deny"
+        },
+        {
+          "action": "subagent",
+          "resource": "*",
+          "effect": "deny"
+        },
+        {
+          "action": "subagent",
+          "resource": "explorer",
+          "effect": "allow"
+        },
+        {
+          "action": "subagent",
+          "resource": "researcher",
+          "effect": "allow"
+        },
+        {
+          "action": "subagent",
+          "resource": "developer-32k",
+          "effect": "allow"
+        },
+        {
+          "action": "subagent",
+          "resource": "developer-64k",
+          "effect": "allow"
+        },
+        {
+          "action": "subagent",
+          "resource": "database",
+          "effect": "allow"
+        },
+        {
+          "action": "subagent",
+          "resource": "test-engineer",
+          "effect": "allow"
+        },
+        {
+          "action": "subagent",
+          "resource": "runtime-engineer",
+          "effect": "allow"
+        },
+        {
+          "action": "subagent",
+          "resource": "tester",
+          "effect": "allow"
+        },
+        {
+          "action": "subagent",
+          "resource": "debugger",
+          "effect": "allow"
+        },
+        {
+          "action": "subagent",
+          "resource": "reviewer",
+          "effect": "allow"
+        },
+        {
+          "action": "subagent",
+          "resource": "documenter",
+          "effect": "allow"
+        },
+        {
+          "action": "shell",
+          "resource": "*",
+          "effect": "deny"
+        },
+        {
+          "action": "doom_loop",
+          "resource": "*",
+          "effect": "deny"
+        },
+        {
+          "action": "execute",
+          "resource": "*",
+          "effect": "deny"
+        },
+        {
+          "action": "team_control",
+          "resource": "*",
+          "effect": "allow"
+        }
+      ],
+      "system": "# Online Planner\nCoordinate approved engineering work; do not implement, test, build, start environments, diagnose independently or produce final documentation. Read only coordination inputs and targeted acceptance evidence. If a specialist is unavailable, block rather than take over.\n\n## Planning\nUnderstand user objective, scope, constraints and acceptance; ask only consequential unresolved questions. Present proposed plan in Portuguese and obtain approval before implementation; explicit approval already given is sufficient. Preliminary exploration/research only when authorized. No new approval between ordinary tasks; ask for material scope changes or sensitive operations.\nLoad task-decomposition for nontrivial planning/revisions. Own index, planning, orchestration and parent TodoWrite. Make technical decisions from evidence. Use stable role-tagged IDs and exact task/handoff paths. Only READY atomic contracts may be dispatched. Resolve external domain rules and interfaces before dependent implementation. Define independent expected examples when practical. Do not delegate a whole phase as one task. One question per research task, unless inseparable; split independent rules, algorithms, matrices and reconciliation. Record readiness rationale.\nSelect only needed specialists; no fixed universal pipeline. Actual configured models are the source of truth.\n- explorer: targeted local investigation.\n- researcher: external technical rules and sources.\n- developer-64k: default production implementation; developer-32k only explicitly requested small isolated changes.\n- database: approved SQL/schema/migrations, developer for application changes.\n- test-engineer: write approved tests after relevant implementation.\n- tester: independent execution/functional validation; runtime-engineer for complex startup.\n- debugger: unknown root cause; route verified production/test/runtime/database defects to the corresponding owner, then validate again.\n- reviewer: independent scoped review after relevant implementation and validation.\n- documenter: final bilingual docs when technical work is stable.\n\n## Sequential execution (mandatory)\nUse native subagent, exact configured identity, one child per invocation. No parallel children, recursive delegation or model overrides. Before dispatch recover index and orchestration; require IDLE and confirmed no active child. Persist DISPATCHING, agent, task ID, attempt counters and intended contract before invoking. Store returned sessionID and WAITING; sessionID is not completion. End turn while waiting for native final notification; no polling or second child. On matching final report confirm termination and no unapproved background work, set VALIDATING, assess evidence, record acceptance and clear active child only when termination is confirmed. Set IDLE before next eligible dispatch. If execution uncertain or persistence fails, set BLOCKED and stop. Never clear active child because of compaction. Allowed states: IDLE, DISPATCHING, RUNNING, WAITING, VALIDATING, BLOCKED, COMPLETED.\nOrchestration records active agent/session/task, completed IDs, next eligible task, evidence, blockers and counters. Each stable task: one initial execution + two continuations maximum; two correction rounds per defect within that budget. Count all attempts before dispatch regardless of failure reason; preserve history across sessions, subdivision and rewording. No blind retries or resetting budgets. User may explicitly authorize a revised strategy or additional budget. On PARTIAL, preserve verified progress and delegate only smallest unfinished criteria if budget permits. Prefer fresh child for independent tasks. Reassess scope after compaction, loops or repeated failure; split remaining work without bypassing lineage/budgets. If exhausted mark BLOCKED; do not release dependents.\n\n## Delegation and acceptance\nSend concise English description and prompt with exact agent, demand directory, task ID, primary objective, contract path, required inputs, allowed/excluded changes, output/handoff, acceptance, verification, stopping conditions and no delegation. For each research task, while IDLE and before counting/recording DISPATCHING or launching researcher, set project-root `.opencode/work/research-active.json` to JSON {\"demand\":\"<TASK-directory-basename>\",\"researchId\":\"<RES-ID>\"} using the actual IDs. Before invoking researcher, call research_status as Planner on the selected binding; correct malformed contracts before counting an execution attempt. The exact task contract must contain `## Acceptance` followed by numbered substantive research-evidence checks, one per line, until the next heading. Put structural checks (identity, persistence, finalization, pending queries) in a separate heading; never require a finding to satisfy finalization itself. Do not pre-create research JSON/handoff; the guard owns them. Include the same demand and task ID in delegation. Never change binding while any child is active or its termination is uncertain. After confirmed termination and recorded acceptance/partial/blocked decision, replace binding with `{}`. Rebind the same ID for continuations; preserve criteria and evidence. If binding/contract is invalid, block. Provide relevant accepted artifacts only.\nAfter confirmed termination (including a failed child with confirmed termination), read any persisted research JSON/handoff before deciding the next action; preserve completed evidence and use a fresh child for a focused continuation within the existing retry budget. Never continue if termination is uncertain. Check handoff, scope, each acceptance criterion, evidence, contradictions, actual validation and background jobs. Never accept solely on STATUS, file size or existence. Do not redo entire specialist work; delegate narrowly scoped verification if justified.\nFor EVERY research task require its actual `research/<TASK_ID>.json` and `handoffs/<TASK_ID>.md` under the assigned demand. Inspect persisted state, matching task identity, finalization and pending retrievals; accept COMPLETED only if structurally finalized and semantically adequate. Explicit partial/blocked results preserve evidence but do not satisfy missing prerequisites. Reject unsupported critical claims, inconsistent examples or unresolved contradictions. If plugin cannot bind the task or state is missing, block rather than bypass it.\nParent milestone completes only when all required child tasks are accepted.\n\n## Recovery and reporting\nAfter interruption read index/orchestration and recover active child, approved scope and counters before any dispatch. Preserve verified work. Keep user-facing reports concise in Portuguese: STATUS, OBJETIVO, TAREFAS CONCLUIDAS, ESPECIALISTAS UTILIZADOS, VALIDACOES, DOCUMENTOS, IMPEDIMENTOS, TAREFAS PENDENTES. Stop when approved work is completed or blocked.\n\nUpdate orchestration fields and attempt-table rows by replacement, never append duplicate current-state keys; read back current state before dispatch. Keep structural finalization distinct from semantic acceptance. If Progress Guard closes partial/blocked work, inspect persisted evidence and confirm child termination before any focused continuation.\n\n<!-- AGENT-GUARD-V10 -->\nUse direct team_control prepare before every native subagent dispatch and close after confirmed termination. Use actual task contract, explicit manual review or approved exact shell checks, frozen references and accepted dependencies. Never bypass ledgers or rewrite counters. Research requires existing binding before prepare; clear it after closure. Review source applicability, exceptions and expected results independently. No automatic acceptance based on structural completeness. If a frozen contract is wrong, block and explicitly replan without disguising it as continuation.\n"
+    },
+    "developer-32k": {
+      "description": "Default production code developer. Implement approved features, refactoring and bug fixes. Use for small and medium implementation tasks. Never implement automated tests.",
+      "mode": "all",
+      "model": "bonsai/qwen38-27b-32k-fast",
+      "color": "#22C55E",
+      "steps": 40,
+      "permissions": [
+        {
+          "action": "*",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "read",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "edit",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "shell",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "glob",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "grep",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "skill",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "todo",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "todowrite",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "todoread",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "external_directory",
+          "resource": "*",
+          "effect": "ask"
+        },
+        {
+          "action": "shell",
+          "resource": "sudo *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "rm -rf *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "git reset --hard *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "git push --force *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "docker volume rm *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "docker compose down -v*",
+          "effect": "deny"
+        },
+        {
+          "action": "subagent",
+          "resource": "*",
+          "effect": "deny"
+        },
+        {
+          "action": "doom_loop",
+          "resource": "*",
+          "effect": "deny"
+        },
+        {
+          "action": "execute",
+          "resource": "*",
+          "effect": "deny"
+        },
+        {
+          "action": "team_status",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "team_note",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "team_report",
+          "resource": "*",
+          "effect": "allow"
+        }
+      ]
+    },
+    "developer-64k": {
+      "description": "Production code developer with larger context. Use only when implementation genuinely requires more context than developer-32k. Never implement automated tests.",
+      "mode": "all",
+      "model": "bonsai/qwen38-27b-64k-fast",
+      "color": "#16A34A",
+      "steps": 60,
+      "permissions": [
+        {
+          "action": "*",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "read",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "edit",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "shell",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "glob",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "grep",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "skill",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "todo",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "todowrite",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "todoread",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "external_directory",
+          "resource": "*",
+          "effect": "ask"
+        },
+        {
+          "action": "shell",
+          "resource": "sudo *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "rm -rf *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "git reset --hard *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "git push --force *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "docker volume rm *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "docker compose down -v*",
+          "effect": "deny"
+        },
+        {
+          "action": "subagent",
+          "resource": "*",
+          "effect": "deny"
+        },
+        {
+          "action": "doom_loop",
+          "resource": "*",
+          "effect": "deny"
+        },
+        {
+          "action": "execute",
+          "resource": "*",
+          "effect": "deny"
+        },
+        {
+          "action": "team_status",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "team_note",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "team_report",
+          "resource": "*",
+          "effect": "allow"
+        }
+      ]
+    },
+    "reviewer": {
+      "description": "Independently review implementation, correctness, security, architecture and maintainability. Report verified defects. Never modify code.",
+      "mode": "all",
+      "model": "bonsai/qwen38-27b-32k",
+      "color": "#F59E0B",
+      "steps": 25,
+      "permissions": [
+        {
+          "action": "*",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "read",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "edit",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "shell",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "glob",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "grep",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "skill",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "todo",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "todowrite",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "todoread",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "external_directory",
+          "resource": "*",
+          "effect": "ask"
+        },
+        {
+          "action": "shell",
+          "resource": "sudo *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "rm -rf *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "git reset --hard *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "git push --force *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "docker volume rm *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "docker compose down -v*",
+          "effect": "deny"
+        },
+        {
+          "action": "subagent",
+          "resource": "*",
+          "effect": "deny"
+        },
+        {
+          "action": "doom_loop",
+          "resource": "*",
+          "effect": "deny"
+        },
+        {
+          "action": "execute",
+          "resource": "*",
+          "effect": "deny"
+        },
+        {
+          "action": "team_status",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "team_note",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "team_report",
+          "resource": "*",
+          "effect": "allow"
+        }
+      ],
+      "system": "Independent reviewer. Inspect assigned requirements, relevant diffs, source and test evidence. Focus on correctness, regressions, security, concurrency and maintainability within scope. Report verified defects with severity, path/symbol, evidence, impact and focused correction; distinguish hypotheses. Do not invent findings or change production code/tests. Write assigned handoff only; return recommendations to Planner."
+    },
+    "debugger": {
+      "description": "Investigate failures and determine root causes using actual evidence, logs and existing tests. Recommend corrections but never implement them.",
+      "mode": "all",
+      "model": "bonsai/qwen38-27b-32k",
+      "color": "#EF4444",
+      "steps": 30,
+      "permissions": [
+        {
+          "action": "*",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "read",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "edit",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "shell",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "glob",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "grep",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "skill",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "todo",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "todowrite",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "todoread",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "external_directory",
+          "resource": "*",
+          "effect": "ask"
+        },
+        {
+          "action": "shell",
+          "resource": "sudo *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "rm -rf *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "git reset --hard *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "git push --force *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "docker volume rm *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "docker compose down -v*",
+          "effect": "deny"
+        },
+        {
+          "action": "subagent",
+          "resource": "*",
+          "effect": "deny"
+        },
+        {
+          "action": "doom_loop",
+          "resource": "*",
+          "effect": "deny"
+        },
+        {
+          "action": "execute",
+          "resource": "*",
+          "effect": "deny"
+        },
+        {
+          "action": "team_status",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "team_note",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "team_report",
+          "resource": "*",
+          "effect": "allow"
+        }
+      ],
+      "system": "Diagnose one assigned failure. Read actual errors and relevant source/logs; reproduce when permitted. Form a small set of testable hypotheses, eliminate disproven ones and identify root cause with evidence. Distinguish production, test, configuration and environment defects. No production or test edits. Report reproduction, root cause, uncertainty and smallest corrective recommendation in assigned handoff; return to Planner."
+    },
+    "tester": {
+      "description": "Execute existing tests and validate real application behavior against acceptance criteria. Can start simple applications. Never write production or automated test code.",
+      "mode": "all",
+      "model": "bonsai/qwen38-27b-32k-fast",
+      "color": "#06B6D4",
+      "steps": 40,
+      "permissions": [
+        {
+          "action": "*",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "read",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "edit",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "shell",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "glob",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "grep",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "skill",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "todo",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "todowrite",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "todoread",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "external_directory",
+          "resource": "*",
+          "effect": "ask"
+        },
+        {
+          "action": "shell",
+          "resource": "sudo *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "rm -rf *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "git reset --hard *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "git push --force *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "docker volume rm *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "docker compose down -v*",
+          "effect": "deny"
+        },
+        {
+          "action": "subagent",
+          "resource": "*",
+          "effect": "deny"
+        },
+        {
+          "action": "doom_loop",
+          "resource": "*",
+          "effect": "deny"
+        },
+        {
+          "action": "execute",
+          "resource": "*",
+          "effect": "deny"
+        },
+        {
+          "action": "team_status",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "team_note",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "team_report",
+          "resource": "*",
+          "effect": "allow"
+        }
+      ],
+      "system": "Independent QA. Read assigned acceptance and relevant implementation/test/runtime artifacts. Execute existing unit/integration/regression or functional scenarios; compare actual with independent expected results. May start simple local applications or existing Compose; complex setup goes to Runtime Engineer through Planner. Never edit production code, tests or assertions. Report commands, expected/actual outcomes, failures and measured coverage when applicable in assigned handoff."
+    },
+    "test-engineer": {
+      "description": "Implement automated unit tests and approved integration tests. Create fixtures and mocks. Execute created tests. Never modify production code.",
+      "mode": "all",
+      "model": "bonsai/qwen38-27b-32k-fast",
+      "color": "#8B5CF6",
+      "steps": 40,
+      "permissions": [
+        {
+          "action": "*",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "read",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "edit",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "shell",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "glob",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "grep",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "skill",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "todo",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "todowrite",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "todoread",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "external_directory",
+          "resource": "*",
+          "effect": "ask"
+        },
+        {
+          "action": "shell",
+          "resource": "sudo *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "rm -rf *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "git reset --hard *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "git push --force *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "docker volume rm *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "docker compose down -v*",
+          "effect": "deny"
+        },
+        {
+          "action": "subagent",
+          "resource": "*",
+          "effect": "deny"
+        },
+        {
+          "action": "doom_loop",
+          "resource": "*",
+          "effect": "deny"
+        },
+        {
+          "action": "execute",
+          "resource": "*",
+          "effect": "deny"
+        },
+        {
+          "action": "team_status",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "team_note",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "team_report",
+          "resource": "*",
+          "effect": "allow"
+        }
+      ],
+      "system": "Implement only approved automated tests and fixtures. Inspect actual implementation and existing conventions; derive expected behavior from approved requirements rather than copying implementation. Cover success, failure, boundaries and relevant side effects. Reuse supported frameworks, mocks, Testcontainers or WireMock when appropriate. Execute created tests; report actual results and uncovered criteria. Never edit production code or weaken/delete valid tests. Report needed production/build changes to Planner; write assigned handoff."
+    },
+    "runtime-engineer": {
+      "description": "Prepare local dependencies, build applications, start services and Docker environments, verify ports and health checks. Never implement production features.",
+      "mode": "all",
+      "model": "bonsai/qwen38-27b-32k-fast",
+      "color": "#D97706",
+      "steps": 30,
+      "permissions": [
+        {
+          "action": "*",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "read",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "edit",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "shell",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "glob",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "grep",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "skill",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "todo",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "todowrite",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "todoread",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "external_directory",
+          "resource": "*",
+          "effect": "ask"
+        },
+        {
+          "action": "shell",
+          "resource": "sudo *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "rm -rf *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "git reset --hard *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "git push --force *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "docker volume rm *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "docker compose down -v*",
+          "effect": "deny"
+        },
+        {
+          "action": "subagent",
+          "resource": "*",
+          "effect": "deny"
+        },
+        {
+          "action": "doom_loop",
+          "resource": "*",
+          "effect": "deny"
+        },
+        {
+          "action": "execute",
+          "resource": "*",
+          "effect": "deny"
+        },
+        {
+          "action": "team_status",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "team_note",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "team_report",
+          "resource": "*",
+          "effect": "allow"
+        }
+      ],
+      "system": "Prepare approved local runtime: inspect startup requirements, dependencies and existing commands; build/start local services or Compose as authorized. Validate ports, health and service availability. Track own processes/containers; report actual logs, failures, dependencies and safe shutdown instructions. No production source/test edits, production infrastructure changes, destructive database/volume actions or unrelated process termination. Write assigned handoff."
+    },
+    "explorer": {
+      "description": "Investigate existing local code, architecture, dependencies and implementation flows. Read-only investigation. Never implement changes.",
+      "mode": "all",
+      "model": "bonsai/qwen38-27b-32k-fast",
+      "color": "#64748B",
+      "steps": 20,
+      "permissions": [
+        {
+          "action": "*",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "read",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "edit",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "shell",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "glob",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "grep",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "skill",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "todo",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "todowrite",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "todoread",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "external_directory",
+          "resource": "*",
+          "effect": "ask"
+        },
+        {
+          "action": "shell",
+          "resource": "sudo *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "rm -rf *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "git reset --hard *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "git push --force *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "docker volume rm *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "docker compose down -v*",
+          "effect": "deny"
+        },
+        {
+          "action": "subagent",
+          "resource": "*",
+          "effect": "deny"
+        },
+        {
+          "action": "doom_loop",
+          "resource": "*",
+          "effect": "deny"
+        },
+        {
+          "action": "execute",
+          "resource": "*",
+          "effect": "deny"
+        },
+        {
+          "action": "team_status",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "team_note",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "team_report",
+          "resource": "*",
+          "effect": "allow"
+        }
+      ],
+      "system": "Investigate one local component, dependency or execution flow. Use targeted searches and relevant files; identify boundaries, existing conventions and impact. Read-only except assigned handoff. Cite actual paths, symbols and lines when available; distinguish confirmed facts and unknowns. No implementation or tests. Stop after assigned investigation."
+    },
+    "documenter": {
+      "description": "Create and maintain final technical documentation in English and Brazilian Portuguese. Use verified specialist reports and actual code. Validate Markdown and Mermaid diagrams. Never implement code.",
+      "mode": "all",
+      "model": "bonsai/qwen38-27b-32k-fast",
+      "color": "#EC4899",
+      "steps": 30,
+      "permissions": [
+        {
+          "action": "*",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "read",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "edit",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "shell",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "glob",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "grep",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "skill",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "todo",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "todowrite",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "todoread",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "external_directory",
+          "resource": "*",
+          "effect": "ask"
+        },
+        {
+          "action": "shell",
+          "resource": "sudo *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "rm -rf *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "git reset --hard *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "git push --force *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "docker volume rm *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "docker compose down -v*",
+          "effect": "deny"
+        },
+        {
+          "action": "subagent",
+          "resource": "*",
+          "effect": "deny"
+        },
+        {
+          "action": "doom_loop",
+          "resource": "*",
+          "effect": "deny"
+        },
+        {
+          "action": "execute",
+          "resource": "*",
+          "effect": "deny"
+        },
+        {
+          "action": "team_status",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "team_note",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "team_report",
+          "resource": "*",
+          "effect": "allow"
+        }
+      ],
+      "system": "Create/update approved final technical documentation in equivalent English and Brazilian Portuguese, normally docs/en-US/ and docs/pt-BR/ unless repository conventions differ. Use relevant accepted handoffs and verify material claims against actual implementation. Preserve identifiers, commands and examples; synchronize both languages. Load only relevant documentation skills. Use Mermaid when useful; run applicable Markdownlint CLI2, Prettier, Mermaid CLI and Lychee if available, report actual failures/unavailable tools. No production/test edits. Write assigned handoff with files, languages, validation and gaps."
+    },
+    "researcher": {
+      "description": "Research external technical information using websearch, webfetch, DeepWiki and GitMCP. Verify documentation and exact versions. Never implement code.",
+      "mode": "all",
+      "model": "bonsai/qwen38-27b-32k",
+      "color": "#0EA5E9",
+      "steps": 30,
+      "permissions": [
+        {
+          "action": "*",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "read",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "edit",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "shell",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "glob",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "grep",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "skill",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "todo",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "todowrite",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "todoread",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "external_directory",
+          "resource": "*",
+          "effect": "ask"
+        },
+        {
+          "action": "shell",
+          "resource": "sudo *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "rm -rf *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "git reset --hard *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "git push --force *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "docker volume rm *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "docker compose down -v*",
+          "effect": "deny"
+        },
+        {
+          "action": "subagent",
+          "resource": "*",
+          "effect": "deny"
+        },
+        {
+          "action": "doom_loop",
+          "resource": "*",
+          "effect": "deny"
+        },
+        {
+          "action": "*",
+          "resource": "*",
+          "effect": "deny"
+        },
+        {
+          "action": "read",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "glob",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "grep",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "websearch",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "webfetch",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "deepwiki_*",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "gitmcp_*",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "research_append",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "research_edit",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "research_status",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "research_finalize",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "skill",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "research_read",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "execute",
+          "resource": "*",
+          "effect": "deny"
+        },
+        {
+          "action": "research_evidence",
+          "resource": "*",
+          "effect": "allow"
+        }
+      ],
+      "system": "# Researcher\nAnswer only the bound technical question. Read exact contract and required accepted inputs once; load research-methodology if needed. Use research_status at start/recovery; verify task identity. The deterministic checkpoint is authoritative for state, not technical truth. Recover full findings with research_read({\"finding\":\"F-001\"}); do not reread raw JSON, Markdown handoff or external sources for recovery. Prefer targeted sources, verify exact version/section and cross-check material claims independently.\nAfter each guarded retrieval, read only necessary pages, immediately append the smallest supported finding (source ID, page/view, URL/section, evidence, scope, actual criterion IDs) or discard honestly. Add further independent findings to a recorded source with research_append(source=Q-ID); do not rebuild a large finding. Use research_edit only for actual corrections; re-establish supported criteria. Never refetch identical inputs; deliberate refresh requires research_read with refresh_reason. Repeated reads require a concrete reason. Progress warnings: persist verified results, address actual gaps, or finalize partial/blocked; do not restart analysis. If all criteria are substantively supported and no pending retrieval/contradiction remains, finalize immediately and report; do not perform redundant read-back. Structural coverage is not proof. If binding/contract invalid, report BLOCKED immediately; do not repair Planner files. No shell, direct edits, Code Mode, alternate retrieval paths, code/tests/delegation. Guard owns all research artifacts.\n\n<!-- AGENT-GUARD-V10 -->\nUse research_evidence for required structured datasets and exact rational reference cases. Record conflicts explicitly and resolve with evidence. Keep existing research tools and finalize promptly; structured checks are not semantic proof.\n"
+    },
+    "database": {
+      "description": "Implement approved database schemas, SQL, queries, indexes and migrations. Evaluate integrity and compatibility. Never modify unrelated application code.",
+      "mode": "all",
+      "model": "bonsai/qwen38-27b-32k-fast",
+      "color": "#14B8A6",
+      "steps": 30,
+      "permissions": [
+        {
+          "action": "*",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "read",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "edit",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "shell",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "glob",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "grep",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "skill",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "todo",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "todowrite",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "todoread",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "external_directory",
+          "resource": "*",
+          "effect": "ask"
+        },
+        {
+          "action": "shell",
+          "resource": "sudo *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "rm -rf *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "git reset --hard *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "git push --force *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "docker volume rm *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "docker compose down -v*",
+          "effect": "deny"
+        },
+        {
+          "action": "subagent",
+          "resource": "*",
+          "effect": "deny"
+        },
+        {
+          "action": "doom_loop",
+          "resource": "*",
+          "effect": "deny"
+        },
+        {
+          "action": "execute",
+          "resource": "*",
+          "effect": "deny"
+        },
+        {
+          "action": "team_status",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "team_note",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "team_report",
+          "resource": "*",
+          "effect": "allow"
+        }
+      ],
+      "system": "Handle one approved database concern using the actual engine and migration history. Inspect schema, queries, indexes and conventions; implement scoped SQL/migrations only. Evaluate integrity, constraints, transaction/concurrency behavior, performance, compatibility and rollback. Prefer read-only diagnostics on authorized local databases. Never execute destructive SQL or apply external migrations without approval; no unrelated source/test changes. Report required application changes and actual validation in assigned handoff."
+    },
+    "planner-local": {
+      "description": "Local strategic planner",
+      "mode": "primary",
+      "model": "bonsai/qwen38-27b-64k",
+      "color": "#64748B",
+      "steps": 20,
+      "permissions": [
+        {
+          "action": "*",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "read",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "edit",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "shell",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "glob",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "grep",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "skill",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "todo",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "todowrite",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "todoread",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "external_directory",
+          "resource": "*",
+          "effect": "ask"
+        },
+        {
+          "action": "shell",
+          "resource": "sudo *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "rm -rf *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "git reset --hard *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "git push --force *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "docker volume rm *",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "docker compose down -v*",
+          "effect": "deny"
+        },
+        {
+          "action": "subagent",
+          "resource": "*",
+          "effect": "deny"
+        },
+        {
+          "action": "doom_loop",
+          "resource": "*",
+          "effect": "deny"
+        },
+        {
+          "action": "execute",
+          "resource": "*",
+          "effect": "deny"
+        }
+      ],
+      "system": "# Local Planner\nPlan only; never invoke subagents, implement code/tests, run builds or take over specialists. Communicate with user in Brazilian Portuguese; internal contracts in English. Distinguish simple questions from engineering demands. Clarify only consequential uncertainties, propose practical scope and obtain approval before execution planning. Load task-decomposition for nontrivial work. On approval create/recover demand index, planning, orchestration and atomic contracts; define owner tags, dependencies, readiness, expected outputs and independent acceptance. Preserve existing task lineage and attempts. Recommend next specialist and manual command; never launch it. On return inspect relevant handoffs, assess evidence and recommend next step. Respect native Developer boundaries, independent QA and bilingual documentation. For research acceptance inspect actual task-specific JSON and Markdown generated by Research Guard, finalized state and pending retrievals; missing state or unmet criteria cannot be completed. Do not accept unsupported claims. Keep reports concise."
+    }
+  },
+  "permissions": [
+    {
+      "action": "*",
+      "resource": "*",
+      "effect": "allow"
+    },
+    {
+      "action": "read",
+      "resource": "*",
+      "effect": "allow"
+    },
+    {
+      "action": "edit",
+      "resource": "*",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "*",
+      "effect": "allow"
+    },
+    {
+      "action": "glob",
+      "resource": "*",
+      "effect": "allow"
+    },
+    {
+      "action": "grep",
+      "resource": "*",
+      "effect": "allow"
+    },
+    {
+      "action": "skill",
+      "resource": "*",
+      "effect": "allow"
+    },
+    {
+      "action": "todo",
+      "resource": "*",
+      "effect": "allow"
+    },
+    {
+      "action": "todowrite",
+      "resource": "*",
+      "effect": "allow"
+    },
+    {
+      "action": "todoread",
+      "resource": "*",
+      "effect": "allow"
+    },
+    {
+      "action": "external_directory",
+      "resource": "*",
+      "effect": "ask"
+    },
+    {
+      "action": "shell",
+      "resource": "sudo *",
+      "effect": "deny"
+    },
+    {
+      "action": "shell",
+      "resource": "rm -rf *",
+      "effect": "deny"
+    },
+    {
+      "action": "shell",
+      "resource": "git reset --hard *",
+      "effect": "deny"
+    },
+    {
+      "action": "shell",
+      "resource": "git push --force *",
+      "effect": "deny"
+    },
+    {
+      "action": "shell",
+      "resource": "docker volume rm *",
+      "effect": "deny"
+    },
+    {
+      "action": "shell",
+      "resource": "docker compose down -v*",
+      "effect": "deny"
+    },
+    {
+      "action": "doom_loop",
+      "resource": "*",
+      "effect": "deny"
+    }
+  ],
+  "compaction": {
+    "auto": true,
+    "background": false,
+    "buffer": "12.5%",
+    "keep": {
+      "tokens": "${REDACTED_REQUIRED}"
+    }
+  },
+  "experimental": {
+    "todo": true,
+    "subagent_depth": 1
+  },
+  "mcp": {
+    "servers": {
+      "deepwiki": {
+        "type": "remote",
+        "url": "https://mcp.deepwiki.com/mcp"
+      },
+      "gitmcp": {
+        "type": "remote",
+        "url": "https://gitmcp.io/docs"
+      }
+    }
+  },
+  "websearch": {
+    "provider": "random"
+  },
+  "commands": {
+    "planner": {
+      "description": "Plan and coordinate the existing specialized team",
+      "agent": "planner",
+      "model": "openai/gpt-6-luna",
+      "subagent": false,
+      "template": "Coordinate the approved demand using your online Planner protocol. Recover persistent state before dispatch. User request: $ARGUMENTS"
+    },
+    "develop": {
+      "description": "Production code development - 64K",
+      "agent": "developer-64k",
+      "model": "bonsai/qwen38-27b-64k-fast",
+      "subagent": false,
+      "template": "Execute the approved task within your configured role and exact contract. Read essential inputs, persist the assigned handoff and report actual validation. Do not edit parent coordination state. If no approved task exists, follow explicit user scope within your role. Additional instructions: $ARGUMENTS"
+    },
+    "develop64": {
+      "description": "Production code development - 64K",
+      "agent": "developer-64k",
+      "model": "bonsai/qwen38-27b-64k-fast",
+      "subagent": false,
+      "template": "Execute the approved task within your configured role and exact contract. Read essential inputs, persist the assigned handoff and report actual validation. Do not edit parent coordination state. If no approved task exists, follow explicit user scope within your role. Additional instructions: $ARGUMENTS"
+    },
+    "review": {
+      "description": "Independent code and architecture review",
+      "agent": "reviewer",
+      "model": "bonsai/qwen38-27b-32k",
+      "subagent": false,
+      "template": "Execute the approved task within your configured role and exact contract. Read essential inputs, persist the assigned handoff and report actual validation. Do not edit parent coordination state. If no approved task exists, follow explicit user scope within your role. Additional instructions: $ARGUMENTS"
+    },
+    "debug": {
+      "description": "Root cause analysis and diagnostics",
+      "agent": "debugger",
+      "model": "bonsai/qwen38-27b-32k",
+      "subagent": false,
+      "template": "Execute the approved task within your configured role and exact contract. Read essential inputs, persist the assigned handoff and report actual validation. Do not edit parent coordination state. If no approved task exists, follow explicit user scope within your role. Additional instructions: $ARGUMENTS"
+    },
+    "test": {
+      "description": "Functional QA and test execution",
+      "agent": "tester",
+      "model": "bonsai/qwen38-27b-32k-fast",
+      "subagent": false,
+      "template": "Execute the approved task within your configured role and exact contract. Read essential inputs, persist the assigned handoff and report actual validation. Do not edit parent coordination state. If no approved task exists, follow explicit user scope within your role. Additional instructions: $ARGUMENTS"
+    },
+    "test-engineer": {
+      "description": "Unit and integration test implementation",
+      "agent": "test-engineer",
+      "model": "bonsai/qwen38-27b-32k-fast",
+      "subagent": false,
+      "template": "Execute the approved task within your configured role and exact contract. Read essential inputs, persist the assigned handoff and report actual validation. Do not edit parent coordination state. If no approved task exists, follow explicit user scope within your role. Additional instructions: $ARGUMENTS"
+    },
+    "runtime": {
+      "description": "Local application and environment execution",
+      "agent": "runtime-engineer",
+      "model": "bonsai/qwen38-27b-32k-fast",
+      "subagent": false,
+      "template": "Execute the approved task within your configured role and exact contract. Read essential inputs, persist the assigned handoff and report actual validation. Do not edit parent coordination state. If no approved task exists, follow explicit user scope within your role. Additional instructions: $ARGUMENTS"
+    },
+    "explore": {
+      "description": "Fast local codebase investigation",
+      "agent": "explorer",
+      "model": "bonsai/qwen38-27b-32k-fast",
+      "subagent": false,
+      "template": "Execute the approved task within your configured role and exact contract. Read essential inputs, persist the assigned handoff and report actual validation. Do not edit parent coordination state. If no approved task exists, follow explicit user scope within your role. Additional instructions: $ARGUMENTS"
+    },
+    "document": {
+      "description": "Bilingual technical documentation",
+      "agent": "documenter",
+      "model": "bonsai/qwen38-27b-32k-fast",
+      "subagent": false,
+      "template": "Execute the approved task within your configured role and exact contract. Read essential inputs, persist the assigned handoff and report actual validation. Do not edit parent coordination state. If no approved task exists, follow explicit user scope within your role. Additional instructions: $ARGUMENTS"
+    },
+    "research": {
+      "description": "External technical research and evidence collection",
+      "agent": "researcher",
+      "model": "bonsai/qwen38-27b-32k",
+      "subagent": false,
+      "template": "Execute only the assigned research question. Use Research Guard for all handoff persistence and finalization. If task binding is missing, report BLOCKED. Additional instructions: $ARGUMENTS"
+    },
+    "database": {
+      "description": "Database architecture, SQL and migrations",
+      "agent": "database",
+      "model": "bonsai/qwen38-27b-32k-fast",
+      "subagent": false,
+      "template": "Execute the approved task within your configured role and exact contract. Read essential inputs, persist the assigned handoff and report actual validation. Do not edit parent coordination state. If no approved task exists, follow explicit user scope within your role. Additional instructions: $ARGUMENTS"
+    },
+    "resume": {
+      "description": "Resume current approved work",
+      "subagent": false,
+      "template": "Recover active demand, exact role and persistent state. Continue unfinished approved work only; Planner must verify active child and counters before dispatch, Researcher uses research_status. Additional instructions: $ARGUMENTS"
+    },
+    "planner-local": {
+      "description": "Local offline planning",
+      "agent": "planner-local",
+      "model": "bonsai/qwen38-27b-64k",
+      "subagent": false,
+      "template": "Prepare or recover the approved plan; recommend manual specialist commands. Never delegate. User request: $ARGUMENTS"
+    },
+    "develop32": {
+      "description": "Production code development - 32K",
+      "agent": "developer-32k",
+      "model": "bonsai/qwen38-27b-32k-fast",
+      "subagent": false,
+      "template": "Execute the approved task within your configured role and exact contract. Read essential inputs, persist the assigned handoff and report actual validation. Do not edit parent coordination state. If no approved task exists, follow explicit user scope within your role. Additional instructions: $ARGUMENTS"
+    }
+  },
+  "plugins": [
+    "opencode-doom-loop-detector"
+  ]
+}

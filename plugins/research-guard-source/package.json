@@ -1,0 +1,6 @@
+{
+  "name": "opencode-research-guard",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "bun test" }
+}
